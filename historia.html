@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nuestros Recuerdos 💖</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      padding:40px 20px;
+      color:#444;
+    }
+
+    .container{
+      max-width:900px;
+      margin:auto;
+    }
+
+    .titulo{
+      text-align:center;
+      color:white;
+      margin-bottom:40px;
+    }
+
+    .titulo h1{
+      font-size:3rem;
+      margin-bottom:10px;
+    }
+
+    .historia{
+      background:white;
+      padding:30px;
+      border-radius:25px;
+      box-shadow:0 10px 30px rgba(0,0,0,0.2);
+      margin-bottom:30px;
+      animation: aparecer 1s ease;
+    }
+
+    .historia p{
+      font-size:1.2rem;
+      line-height:1.8;
+      margin-bottom:20px;
+    }
+
+    .galeria{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+    }
+
+    .galeria img{
+      width:100%;
+      height:300px;
+      object-fit:cover;
+      border-radius:20px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.2);
+      transition:0.3s;
+    }
+
+    .galeria img:hover{
+      transform:scale(1.03);
+    }
+
+    .volver{
+      display:block;
+      width:max-content;
+      margin:40px auto;
+      background:#ff4d6d;
+      color:white;
+      text-decoration:none;
+      padding:15px 30px;
+      border-radius:50px;
+      font-size:1.1rem;
+      transition:0.3s;
+    }
+
+    .volver:hover{
+      background:#ff1e4d;
+    }
+
+    @keyframes aparecer{
+      from{
+        opacity:0;
+        transform:translateY(30px);
+      }
+      to{
+        opacity:1;
+        transform:translateY(0);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="titulo">
+      <h1>Nuestros Recuerdos 💖</h1>
+      <p>Gracias por todos estos momentos hermosos 🌸</p>
+    </div>
+
+    <div class="historia">
+  <p>
+    Mamá… 💖
+  </p>
+
+  <p>
+    Sé que no siempre fui el mejor hijo del mundo.
+    Muchas veces cometí errores, no entendí tus consejos
+    o incluso pensé que no me comprendías como yo quería.
+  </p>
+
+  <p>
+    Hubo momentos en los que sentía que el apoyo que me dabas
+    no era exactamente como yo esperaba, y quizá por eso
+    no siempre valoré todo lo que hacías por mí.
+    Pero con el tiempo entendí algo muy importante:
+    detrás de cada regaño, cada preocupación
+    y cada consejo, siempre estuvo tu amor.
+  </p>
+
+  <p>
+    Hoy entiendo que nadie me ha querido de la manera
+    en que tú lo haces.
+    Porque aunque a veces no coincidamos,
+    aunque pensemos diferente o discutamos,
+    nunca has dejado de estar para mí.
+  </p>
+
+  <p>
+    Gracias por seguir apoyándome incluso cuando yo mismo
+    no sabía qué hacer con mi vida.
+    Gracias por preocuparte por mí todos los días,
+    aunque muchas veces no lo diga.
+    Y gracias por nunca rendirte conmigo.
+  </p>
+
+  <p>
+    Tal vez no soy perfecto,
+    pero soy muy feliz de tenerte como mamá.
+    Y aunque no siempre sepa demostrarlo,
+    te quiero muchísimo y valoro cada sacrificio
+    que has hecho por mí.
+  </p>
+
+  <p>
+    Con el tiempo entendí que el amor de una madre
+    no siempre se demuestra de la forma que uno espera…
+    pero sí de la forma que más necesitamos.
+  </p>
+
+  <p>
+    Gracias por todo, mamá 🌸
+    Gracias por tu paciencia,
+    tu fuerza y tu amor infinito.
+  </p>
+
+  <p style="text-align:center; font-size:1.5rem; color:#ff4d6d;">
+    Feliz Día de las Madres 💕
+  </p>
+</div>
+
+    <!-- GALERÍA -->
+    <div class="galeria">
+
+      <img src="2.jpeg" alt="Foto 1">
+
+      <img src="3.jpeg" alt="Foto 2">
+
+      <img src="1.jpeg" alt="Foto 3">
+
+    </div>
+
+    <a href="index.html" class="volver">
+      Volver 💖
+    </a>
+
+  </div>
+
+</body>
+</html>
